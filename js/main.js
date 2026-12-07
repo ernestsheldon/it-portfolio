@@ -336,7 +336,8 @@
           "<span class=\"term-ok\">Lab 01:</span> Active Directory Enterprise Setup (VMware Domain Controller, OUs, GPOs)",
           "<span class=\"term-ok\">Lab 02:</span> Packet Analysis & Topology Lab (Cisco Packet Tracer + Wireshark captures)",
           "<span class=\"term-ok\">Lab 03:</span> Linux CLI Diagnostics (netstat, journalctl, chmod, connectivity checks)",
-          "<span class=\"term-muted\">Tip: Visit ./labs.html for interactive diagrams & step-by-step walkthroughs.</span>"
+          "<span class=\"term-ok\">Lab 04:</span> TechLife 3D CompTIA A+ & Network+ Simulator (Godot 4 & Blender 5)",
+          "<span class=\"term-muted\">Tip: Visit ./labs.html for diagrams & ./study-lab.html for Cert, Interview & GED prep.</span>"
         ];
       },
       osi: function () {

@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cert, Interview &amp; GED Study Lab | Ernest Sheldon</title>
+  <meta name="description" content="Interactive IT Help Desk &amp; Career Study Lab: CompTIA A+ drills, Network+ port flashcards &amp; subnetting, Help Desk mock interview trainer, GED Prep Studio, and readiness tracker.">
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html">
+        <span class="brand-mark" aria-hidden="true">&gt;_</span>
+        <span data-cfg-text="brandHandle">ES // IT-OPS</span>
+      </a>
+
+      <div class="nav-wrap" data-nav-wrap>
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a class="nav-link" href="./index.html">Home</a>
+          <a class="nav-link" href="./labs.html">Labs</a>
+          <a class="nav-link" href="./runbooks.html">Runbooks</a>
+          <a class="nav-link is-active" href="./study-lab.html" aria-current="page">Study Lab</a>
+          <a class="nav-link" href="./resume.html">Resume</a>
+        </nav>
+      </div>
+
+      <div class="header-actions">
+        <span class="status-pill"><span class="status-dot" aria-hidden="true"></span><span>Open to IT Roles</span></span>
+        <button type="button" class="icon-btn" data-theme-toggle aria-label="Switch theme">☀ Light</button>
+        <button type="button" class="icon-btn mobile-menu-btn" data-menu-toggle aria-expanded="false" aria-label="Toggle navigation menu">☰ Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <div class="section-eyebrow">// Certification, Interview &amp; GED Workbench</div>
+        <h1>Interactive Learning &amp; Readiness Lab</h1>
+        <p class="section-lead">
+          Hands-on practice drills built to reinforce CompTIA A+ &amp; Network+ exam objectives, sharpen Help Desk interview answers, review GED Math/RLA/Science/Social Studies, and track job-readiness milestones.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar" role="tablist" aria-label="Study lab sections">
+          <button type="button" class="filter-pill is-active" role="tab" aria-selected="true" data-study-tab="aplus">CompTIA A+ Drill</button>
+          <button type="button" class="filter-pill" role="tab" aria-selected="false" data-study-tab="netplus">Network+ &amp; Ports</button>
+          <button type="button" class="filter-pill" role="tab" aria-selected="false" data-study-tab="interview">Mock Interviews</button>
+          <button type="button" class="filter-pill" role="tab" aria-selected="false" data-study-tab="ged">GED Prep Studio</button>
+          <button type="button" class="filter-pill" role="tab" aria-selected="false" data-study-tab="checklist">Readiness Checklist</button>
+        </div>
+
+        <!-- Tab 1: CompTIA A+ -->
+        <div class="study-panel is-active" data-study-panel="aplus">
+          <div class="study-topbar">
+            <div>
+              <h2 style="margin-bottom:0.25rem;">CompTIA A+ Practice Drill (Core 1 &amp; Core 2)</h2>
+              <p style="margin:0;color:var(--text-muted);">12 real-world exam scenarios covering hardware, printers, Windows recovery, Active Directory, malware removal, and troubleshooting.</p>
+            </div>
+            <div class="btn-row">
+              <span class="score-badge" id="aplus-score">Score: 0 / 12</span>
+              <button type="button" class="btn btn-ghost btn-sm" id="aplus-retry-missed">Retry Missed</button>
+              <button type="button" class="btn btn-secondary btn-sm" id="aplus-reset">Reset Drill</button>
+            </div>
+          </div>
+          <div id="aplus-quiz-container"></div>
+        </div>
+
+        <!-- Tab 2: Network+ & Ports -->
+        <div class="study-panel" data-study-panel="netplus">
+          <div class="study-topbar">
+            <div>
+              <h2 style="margin-bottom:0.25rem;">Common TCP/UDP Port Flashcards</h2>
+              <p style="margin:0;color:var(--text-muted);">Click any card to reveal protocol name, transport (TCP/UDP), and what it does in real troubleshooting.</p>
+            </div>
+            <div class="btn-row">
+              <button type="button" class="btn btn-secondary btn-sm" id="ports-reveal-all">Reveal / Hide All</button>
+            </div>
+          </div>
+          <div class="flashcard-grid" id="ports-flashcards"></div>
+
+          <div class="study-topbar" style="margin-top:1.5rem;">
+            <div>
+              <h2 style="margin-bottom:0.25rem;">Network+ &amp; Subnetting Scenarios</h2>
+              <p style="margin:0;color:var(--text-muted);">8 OSI, CIDR subnetting, DNS/DHCP, VLAN, and Wi-Fi questions.</p>
+            </div>
+            <div class="btn-row">
+              <span class="score-badge" id="netplus-score">Score: 0 / 8</span>
+              <button type="button" class="btn btn-secondary btn-sm" id="netplus-reset">Reset Quiz</button>
+            </div>
+          </div>
+          <div id="netplus-quiz-container"></div>
+        </div>
+
+        <!-- Tab 3: Mock Interview Trainer -->
+        <div class="study-panel" data-study-panel="interview">
+          <div class="study-topbar">
+            <div>
+              <h2 style="margin-bottom:0.25rem;">IT Help Desk Mock Interview Trainer</h2>
+              <p style="margin:0;color:var(--text-muted);">Practice speaking your answer out loud or typing key points before revealing the model structure. Ratings save in your browser.</p>
+            </div>
+            <span class="score-badge" id="interview-ready-count">Ready: 0 / 8</span>
+          </div>
+          <div id="interview-container"></div>
+        </div>
+
+        <!-- Tab 4: GED Prep Studio -->
+        <div class="study-panel" data-study-panel="ged">
+          <div class="study-topbar">
+            <div>
+              <h2 style="margin-bottom:0.25rem;">GED Prep Studio (Math, RLA, Science &amp; Social Studies)</h2>
+              <p style="margin:0;color:var(--text-muted);">Focused high-yield GED questions + step-by-step explanations. You earn your GED one topic at a time!</p>
+            </div>
+            <div class="btn-row">
+              <span class="score-badge" id="ged-score">Score: 0 / 16</span>
+              <button type="button" class="btn btn-secondary btn-sm" id="ged-reset">Reset GED Quiz</button>
+            </div>
+          </div>
+
+          <div class="card" style="margin-bottom:1.25rem;">
+            <div class="card-kicker">Quick GED Formula &amp; Strategy Sheet</div>
+            <div class="grid-2" style="margin-top:0.5rem;">
+              <div>
+                <p style="margin-bottom:0.4rem;"><strong>Math Essentials:</strong></p>
+                <ul style="margin:0;">
+                  <li>Slope: <code>m = (y2 - y1) / (x2 - x1)</code> &amp; Line: <code>y = mx + b</code></li>
+                  <li>Percent Change: <code>(New - Old) / Old × 100</code></li>
+                  <li>Pythagorean Theorem: <code>a² + b² = c²</code> | Area of Triangle: <code>½ × b × h</code></li>
+                </ul>
+              </div>
+              <div>
+                <p style="margin-bottom:0.4rem;"><strong>RLA, Science &amp; Social Studies Strategy:</strong></p>
+                <ul style="margin:0;">
+                  <li><strong>RLA Essay:</strong> Pick the stronger evidence-backed argument, cite 2–3 facts from the text, and write 4–5 clear paragraphs.</li>
+                  <li><strong>Science &amp; Social Studies:</strong> Read chart axes/units first; distinguish correlation vs. causation and primary vs. secondary sources.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filter GED questions by subject">
+            <button type="button" class="filter-pill is-active" data-ged-filter="all" aria-pressed="true">All Subjects (16)</button>
+            <button type="button" class="filter-pill" data-ged-filter="Math" aria-pressed="false">Math (4)</button>
+            <button type="button" class="filter-pill" data-ged-filter="RLA" aria-pressed="false">RLA (4)</button>
+            <button type="button" class="filter-pill" data-ged-filter="Science" aria-pressed="false">Science (4)</button>
+            <button type="button" class="filter-pill" data-ged-filter="Social Studies" aria-pressed="false">Social Studies (4)</button>
+          </div>
+          <div id="ged-quiz-container"></div>
+        </div>
+
+        <!-- Tab 5: Readiness Checklist -->
+        <div class="study-panel" data-study-panel="checklist">
+          <div class="study-topbar">
+            <div>
+              <h2 style="margin-bottom:0.25rem;">Career, Cert &amp; GED Readiness Tracker</h2>
+              <p style="margin:0;color:var(--text-muted);">Check off milestones as you complete them — progress automatically saves in this browser.</p>
+            </div>
+            <div class="btn-row">
+              <span class="score-badge" id="checklist-total">Completed: 0 / 20</span>
+              <button type="button" class="btn btn-ghost btn-sm" id="checklist-reset">Reset Checklist</button>
+            </div>
+          </div>
+          <div class="grid-2" id="checklist-container"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p style="margin:0;">&copy; <span data-cfg-year>2026</span> <span data-cfg-text="name">Ernest Sheldon</span> · Built for IT Help Desk &amp; Network Support Roles</p>
+      <div class="footer-links">
+        <a href="./index.html">Home</a>
+        <a href="./labs.html">Labs</a>
+        <a href="./runbooks.html">Runbooks</a>
+        <a href="./study-lab.html">Study Lab</a>
+        <a href="./resume.html">Resume</a>
+        <a data-cfg-github href="https://github.com/ernestsheldon" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./js/config.js"></script>
+  <script src="./js/main.js"></script>
+  <script src="./js/study-lab.js"></script>
+</body>
+</html>

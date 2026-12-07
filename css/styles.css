@@ -1214,6 +1214,226 @@ main {
   margin-bottom: 0.85rem;
 }
 
+/* Study Lab Components (Certs, Flashcards, Interview Trainer, GED, Checklist) */
+.study-panel {
+  display: none;
+}
+
+.study-panel.is-active {
+  display: block;
+}
+
+.study-topbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+
+.score-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  color: var(--emerald);
+  background: var(--emerald-soft);
+  border: 1px solid rgba(16, 185, 129, 0.3);
+  padding: 0.38rem 0.8rem;
+  border-radius: 999px;
+}
+
+.quiz-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 1.35rem;
+  margin-bottom: 1.15rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.quiz-question {
+  font-size: 1.04rem;
+  font-weight: 600;
+  color: var(--text-main);
+  margin-bottom: 0.9rem;
+}
+
+.quiz-options {
+  display: grid;
+  gap: 0.55rem;
+}
+
+.quiz-option {
+  width: 100%;
+  text-align: left;
+  background: var(--bg-elevated);
+  color: var(--text-secondary);
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  padding: 0.68rem 0.9rem;
+  font-family: var(--font-sans);
+  font-size: 0.92rem;
+  cursor: pointer;
+  transition: border-color 0.14s ease, background 0.14s ease, color 0.14s ease;
+}
+
+.quiz-option:hover:not(:disabled) {
+  border-color: var(--border-strong);
+  background: var(--bg-chip);
+  color: var(--text-main);
+}
+
+.quiz-option:disabled {
+  cursor: default;
+}
+
+.quiz-option.is-correct {
+  background: var(--emerald-soft);
+  border-color: var(--emerald);
+  color: var(--text-main);
+  font-weight: 600;
+}
+
+.quiz-option.is-wrong {
+  background: rgba(251, 113, 133, 0.14);
+  border-color: var(--rose);
+  color: var(--text-main);
+}
+
+.quiz-explain {
+  margin-top: 0.85rem;
+  padding: 0.78rem 0.95rem;
+  border-radius: 9px;
+  background: var(--bg-chip);
+  border: 1px solid var(--border-strong);
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.quiz-explain[hidden] {
+  display: none;
+}
+
+.flashcard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 0.85rem;
+  margin-bottom: 1.75rem;
+}
+
+.flashcard-btn {
+  text-align: left;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1rem;
+  color: var(--text-main);
+  cursor: pointer;
+  transition: border-color 0.16s ease, transform 0.14s ease, background 0.16s ease;
+}
+
+.flashcard-btn:hover {
+  border-color: var(--border-strong);
+  transform: translateY(-1px);
+}
+
+.flashcard-btn.is-flipped {
+  background: var(--bg-chip);
+  border-color: var(--accent);
+}
+
+.flashcard-port {
+  font-family: var(--font-mono);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--accent);
+  margin-bottom: 0.25rem;
+}
+
+.flashcard-sub {
+  font-size: 0.84rem;
+  color: var(--text-muted);
+}
+
+.flashcard-answer {
+  margin-top: 0.55rem;
+  padding-top: 0.55rem;
+  border-top: 1px dashed var(--border);
+  font-size: 0.86rem;
+  color: var(--text-secondary);
+}
+
+.scratchpad {
+  width: 100%;
+  min-height: 82px;
+  resize: vertical;
+  background: var(--bg-elevated);
+  color: var(--text-main);
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  padding: 0.7rem 0.85rem;
+  font-family: var(--font-sans);
+  font-size: 0.92rem;
+  margin: 0.75rem 0;
+}
+
+.scratchpad:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.progress-track {
+  width: 100%;
+  height: 9px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  overflow: hidden;
+  margin: 0.5rem 0 0.85rem;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--accent), var(--emerald));
+  width: 0%;
+  transition: width 0.25s ease;
+}
+
+.check-list {
+  display: grid;
+  gap: 0.55rem;
+}
+
+.check-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  padding: 0.65rem 0.8rem;
+  border-radius: 9px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  cursor: pointer;
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+}
+
+.check-row input[type="checkbox"] {
+  margin-top: 0.25rem;
+  accent-color: var(--emerald);
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+
+.check-row.is-checked {
+  border-color: rgba(16, 185, 129, 0.35);
+  background: var(--emerald-soft);
+  color: var(--text-main);
+}
+
 /* Subtle Reveal */
 .reveal {
   opacity: 1;

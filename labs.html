@@ -26,6 +26,7 @@
           <a class="nav-link" href="./index.html">Home</a>
           <a class="nav-link is-active" href="./labs.html" aria-current="page">Labs</a>
           <a class="nav-link" href="./runbooks.html">Runbooks</a>
+          <a class="nav-link" href="./study-lab.html">Study Lab</a>
           <a class="nav-link" href="./resume.html">Resume</a>
         </nav>
       </div>
@@ -52,10 +53,11 @@
     <section class="section">
       <div class="container">
         <div class="filter-bar" role="group" aria-label="Filter labs by category">
-          <button type="button" class="filter-pill is-active" data-lab-filter="all" aria-pressed="true">All Labs (3)</button>
+          <button type="button" class="filter-pill is-active" data-lab-filter="all" aria-pressed="true">All Labs (4)</button>
           <button type="button" class="filter-pill" data-lab-filter="ad" aria-pressed="false">Active Directory</button>
           <button type="button" class="filter-pill" data-lab-filter="network" aria-pressed="false">Networking &amp; Wireshark</button>
           <button type="button" class="filter-pill" data-lab-filter="linux" aria-pressed="false">Linux &amp; CLI</button>
+          <button type="button" class="filter-pill" data-lab-filter="sim" aria-pressed="false">Simulators &amp; Training</button>
         </div>
 
         <!-- Lab 1: Active Directory -->
@@ -289,6 +291,87 @@
             </ul>
           </div>
         </article>
+
+        <!-- Lab 4: TechLife 3D CompTIA Simulator -->
+        <article id="lab-techlife" class="lab-card" data-lab-category="sim" data-tab-group>
+          <div class="card-head">
+            <div>
+              <div class="card-kicker">Lab 04 · Interactive 3D Training Simulator</div>
+              <h2 style="margin-bottom:0.35rem;">TechLife — 3D CompTIA A+ &amp; Network+ Career Simulator (Godot 4 &amp; Blender 5)</h2>
+              <p style="margin-bottom:0;color:var(--text-secondary);">Sims-style 3D IT career training simulator bridging instructor-led certification drills with unassisted field help desk tickets.</p>
+            </div>
+            <span class="tag tag-emerald">Godot 4 + Blender 5</span>
+          </div>
+
+          <div class="tab-bar" role="tablist" aria-label="TechLife simulator details">
+            <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-tab-target="arch">Architecture Diagram</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab-target="modules">Training Modules</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab-target="objectives">Cert Objectives Covered</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab-target="impact">Career Impact</button>
+          </div>
+
+          <div class="tab-panel is-active" data-tab-panel="arch">
+            <div class="diagram-frame">
+              <svg viewBox="0 0 760 195" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="TechLife 3D IT Career Simulator four-stage training pipeline diagram">
+                <rect x="12" y="12" width="736" height="171" rx="12" fill="#07101f" stroke="#1e3a5f" stroke-width="1.5"/>
+                <text x="28" y="36" fill="#38bdf8" font-family="JetBrains Mono, monospace" font-size="12">TechLife Career Loop (Guided Instructor Labs → Unassisted Field Tickets → Cert Exam)</text>
+
+                <rect x="28" y="60" width="155" height="94" rx="10" fill="#0d1b31" stroke="#38bdf8" stroke-width="1.5"/>
+                <text x="42" y="86" fill="#38bdf8" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="700">1. Hardware Bench</text>
+                <text x="42" y="108" fill="#cbd5e1" font-family="Inter, sans-serif" font-size="11">Modular 3D PC &amp; Rack</text>
+                <text x="42" y="127" fill="#94a3b8" font-family="Inter, sans-serif" font-size="11">RAM, CPU cooler, RAID</text>
+                <text x="42" y="144" fill="#10b981" font-family="JetBrains Mono, monospace" font-size="10.5">A+ Core 1 Hardware</text>
+
+                <line x1="183" y1="107" x2="210" y2="107" stroke="#10b981" stroke-width="2"/>
+
+                <rect x="210" y="60" width="155" height="94" rx="10" fill="#0d1b31" stroke="#38bdf8" stroke-width="1.5"/>
+                <text x="224" y="86" fill="#38bdf8" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="700">2. T568B Cabling</text>
+                <text x="224" y="108" fill="#cbd5e1" font-family="Inter, sans-serif" font-size="11">TIA/EIA-568B Pinout</text>
+                <text x="224" y="127" fill="#94a3b8" font-family="Inter, sans-serif" font-size="11">Patch panel &amp; continuity</text>
+                <text x="224" y="144" fill="#10b981" font-family="JetBrains Mono, monospace" font-size="10.5">Layer 1 Physical Lab</text>
+
+                <line x1="365" y1="107" x2="392" y2="107" stroke="#10b981" stroke-width="2"/>
+
+                <rect x="392" y="60" width="155" height="94" rx="10" fill="#0d1b31" stroke="#38bdf8" stroke-width="1.5"/>
+                <text x="406" y="86" fill="#38bdf8" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="700">3. OS &amp; Switch CLI</text>
+                <text x="406" y="108" fill="#cbd5e1" font-family="Inter, sans-serif" font-size="11">Live terminal commands</text>
+                <text x="406" y="127" fill="#94a3b8" font-family="Inter, sans-serif" font-size="11">ipconfig, ping, nslookup</text>
+                <text x="406" y="144" fill="#10b981" font-family="JetBrains Mono, monospace" font-size="10.5">A+ Core 2 &amp; Net+</text>
+
+                <line x1="547" y1="107" x2="574" y2="107" stroke="#10b981" stroke-width="2"/>
+
+                <rect x="574" y="60" width="155" height="94" rx="10" fill="#0d1b31" stroke="#10b981" stroke-width="1.5"/>
+                <text x="588" y="86" fill="#10b981" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="700">4. Field &amp; Certs</text>
+                <text x="588" y="108" fill="#cbd5e1" font-family="Inter, sans-serif" font-size="11">6-step ticket triage</text>
+                <text x="588" y="127" fill="#94a3b8" font-family="Inter, sans-serif" font-size="11">Help → Net → SysAdmin</text>
+                <text x="588" y="144" fill="#38bdf8" font-family="JetBrains Mono, monospace" font-size="10.5">Exam Promotion Track</text>
+              </svg>
+            </div>
+          </div>
+
+          <div class="tab-panel" data-tab-panel="modules">
+            <ul>
+              <li><strong>4-Zone 3D Office World:</strong> Designed an interactive office floor, training lab, ESD repair bench, and server room using custom PBR textures and rigged `.glb` hardware/characters in Blender 5 and Godot 4.7.</li>
+              <li><strong>Guided → Independent Learning:</strong> Instructor NPCs walk players step-by-step through hardware assembly, TIA/EIA-568B Ethernet termination, and switch/workstation CLI diagnostics before unlocking unassisted field tickets.</li>
+              <li><strong>Career Progression Loop:</strong> Players advance from Entry-Level Help Desk Technician to Network Support Tech to System Administrator by resolving tickets and passing A+ and Network+ style certification exams.</li>
+            </ul>
+          </div>
+
+          <div class="tab-panel" data-tab-panel="objectives">
+            <ul>
+              <li><strong>Hardware &amp; Physical Layer:</strong> Unseated RAM/POST faults, thermal cooling diagnostics, modular 42U rack drive bays, and T568B cabling continuity tests.</li>
+              <li><strong>Networking &amp; CLI Diagnostics:</strong> APIPA (<code>169.254.x.x</code>) troubleshooting, DNS misconfigurations, managed 24-port switch inspection, and TCP/IP command practice.</li>
+              <li><strong>Troubleshooting Methodology:</strong> Enforces CompTIA's 6-step troubleshooting workflow from problem identification through verification and documentation.</li>
+            </ul>
+          </div>
+
+          <div class="tab-panel" data-tab-panel="impact">
+            <ul>
+              <li>Demonstrates active mastery-by-building: turning certification objectives into interactive simulations rather than passive flashcards.</li>
+              <li>Pair this 3D lab with the live browser-based <a href="./study-lab.html">Interactive Study Lab</a> to drill A+, Network+, Help Desk interviews, and GED prep anytime.</li>
+            </ul>
+          </div>
+        </article>
       </div>
     </section>
   </main>
@@ -300,6 +383,7 @@
         <a href="./index.html">Home</a>
         <a href="./labs.html">Labs</a>
         <a href="./runbooks.html">Runbooks</a>
+        <a href="./study-lab.html">Study Lab</a>
         <a href="./resume.html">Resume</a>
         <a data-cfg-github href="https://github.com/ernestsheldon" target="_blank" rel="noopener noreferrer">GitHub</a>
       </div>
