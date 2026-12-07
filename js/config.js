@@ -17,7 +17,7 @@ window.SITE_CONFIG = {
   email: "ernestsheldon64@gmail.com",
 
   // Add your full LinkedIn profile URL (e.g., "https://www.linkedin.com/in/your-handle") to auto-enable LinkedIn links.
-  linkedinUrl: "https://www.linkedin.com/in/ernest-sheldon-a16200292/",
+  linkedinUrl: "https://www.linkedin.com/in/ernest-sheldon/",
 
   // Honest, current certification & learning track entries shown on Home & Resume pages.
   certifications: [
