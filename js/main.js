@@ -320,7 +320,7 @@
         return [
           "<span class=\"term-ok\">" + escapeHtml(cfg.name || "Ernest Sheldon") + "</span> · " + escapeHtml(cfg.headline || "IT Help Desk & Network Support Specialist"),
           "Focus: Tier 1/2 Support, Active Directory, VMware Labs, Wireshark & Linux CLI",
-          "Status: <span class=\"term-ok\">" + escapeHtml(cfg.availability || "Available for IT Support Roles") + "</span>"
+          "Status: <span class=\"term-ok\">" + escapeHtml(cfg.availability || "IT Home Lab & Continuous Learning") + "</span>"
         ];
       },
       skills: function () {
