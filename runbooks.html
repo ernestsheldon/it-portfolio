@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OSI Runbooks &amp; Ticket Simulator | Ernest Sheldon IT Portfolio</title>
+  <meta name="description" content="Interactive 7-layer OSI diagnostic workbench and Tier-1 IT Help Desk Ticket Simulator by Ernest Sheldon.">
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html">
+        <span class="brand-mark" aria-hidden="true">&gt;_</span>
+        <span data-cfg-text="brandHandle">ES // IT-OPS</span>
+      </a>
+
+      <div class="nav-wrap" data-nav-wrap>
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a class="nav-link" href="./index.html">Home</a>
+          <a class="nav-link" href="./labs.html">Labs</a>
+          <a class="nav-link is-active" href="./runbooks.html" aria-current="page">Runbooks</a>
+          <a class="nav-link" href="./resume.html">Resume</a>
+        </nav>
+      </div>
+
+      <div class="header-actions">
+        <span class="status-pill"><span class="status-dot" aria-hidden="true"></span><span>Open to IT Roles</span></span>
+        <button type="button" class="icon-btn" data-theme-toggle aria-label="Switch theme">☀ Light</button>
+        <button type="button" class="icon-btn mobile-menu-btn" data-menu-toggle aria-expanded="false" aria-label="Toggle navigation menu">☰ Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <div class="section-eyebrow">// Interactive Support Workbench</div>
+        <h1>OSI Runbooks &amp; Tier-1 Ticket Simulator</h1>
+        <p class="section-lead">
+          Demonstrating how I isolate network, identity, and system incidents systematically from Layer 1 up to clear end-user communication.
+        </p>
+      </div>
+    </section>
+
+    <!-- Full 7-Layer OSI Workbench -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-eyebrow">// 01. OSI Diagnostic Workbench</div>
+            <h2 class="section-title">Layer-by-Layer Command Reference</h2>
+            <p class="section-lead">Select an OSI layer and switch between Linux CLI and Windows CLI views.</p>
+          </div>
+        </div>
+
+        <div class="osi-layout" data-osi-explorer>
+          <div class="osi-stack" data-osi-stack aria-label="OSI 7 layers"></div>
+          <div class="osi-panel" data-osi-detail aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tier-1 Help Desk Ticket Simulator -->
+    <section id="simulator" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-eyebrow">// 02. Tier-1 Incident Walkthroughs</div>
+            <h2 class="section-title">Interactive Help Desk Ticket Simulator</h2>
+            <p class="section-lead">Pick a realistic support ticket on the left and step through triage, isolation, root cause, and user update.</p>
+          </div>
+        </div>
+
+        <div class="sim-grid">
+          <div class="ticket-list" data-ticket-list aria-label="Support ticket scenarios"></div>
+          <div class="osi-panel" data-ticket-stage aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p style="margin:0;">&copy; <span data-cfg-year>2026</span> <span data-cfg-text="name">Ernest Sheldon</span> · Built for IT Help Desk &amp; Network Support Roles</p>
+      <div class="footer-links">
+        <a href="./index.html">Home</a>
+        <a href="./labs.html">Labs</a>
+        <a href="./runbooks.html">Runbooks</a>
+        <a href="./resume.html">Resume</a>
+        <a data-cfg-github href="https://github.com/ernestsheldon" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./js/config.js"></script>
+  <script src="./js/main.js"></script>
+</body>
+</html>

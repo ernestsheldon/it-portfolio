@@ -1,218 +1,346 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>IT Technical Portfolio</title>
-    <style>
-        :root {
-            --primary: #2563eb;
-            --bg: #0f172a;
-            --card-bg: #1e293b;
-            --text-main: #f8fafc;
-            --text-muted: #94a3b8;
-            --accent: #38bdf8;
-        }
-
-        body {
-            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-            background-color: var(--bg);
-            color: var(--text-main);
-            margin: 0;
-            padding: 0;
-            line-height: 1.6;
-        }
-
-        .container {
-            max-width: 900px;
-            margin: 0 auto;
-            padding: 2rem 1rem;
-        }
-
-        header {
-            text-align: center;
-            padding: 3rem 0;
-            border-bottom: 1px solid var(--card-bg);
-        }
-
-        h1 {
-            font-size: 2.5rem;
-            margin-bottom: 0.5rem;
-            color: var(--text-main);
-        }
-
-        .subtitle {
-            font-size: 1.25rem;
-            color: var(--accent);
-            margin-bottom: 1rem;
-        }
-
-        .summary {
-            color: var(--text-muted);
-            max-width: 700px;
-            margin: 0 auto;
-        }
-
-        section {
-            margin: 3rem 0;
-        }
-
-        h2 {
-            font-size: 1.75rem;
-            color: var(--accent);
-            border-bottom: 2px solid var(--primary);
-            padding-bottom: 0.5rem;
-            margin-bottom: 1.5rem;
-        }
-
-        .grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 1.5rem;
-        }
-
-        .card {
-            background-color: var(--card-bg);
-            padding: 1.5rem;
-            border-radius: 8px;
-            border: 1px solid #334155;
-        }
-
-        .card h3 {
-            margin-top: 0;
-            color: var(--text-main);
-        }
-
-        .card ul {
-            padding-left: 1.2rem;
-            color: var(--text-muted);
-        }
-
-        .card li {
-            margin-bottom: 0.5rem;
-        }
-
-        .tag {
-            display: inline-block;
-            background-color: rgba(37, 99, 235, 0.2);
-            color: var(--accent);
-            padding: 0.2rem 0.6rem;
-            border-radius: 4px;
-            font-size: 0.85rem;
-            margin-right: 0.4rem;
-            margin-bottom: 0.4rem;
-        }
-
-        .contact-btn {
-            display: inline-block;
-            background-color: var(--primary);
-            color: white;
-            padding: 0.75rem 1.5rem;
-            border-radius: 6px;
-            text-decoration: none;
-            font-weight: bold;
-            margin-top: 1rem;
-            transition: background 0.2s;
-        }
-
-        .contact-btn:hover {
-            background-color: #1d4ed8;
-        }
-
-        footer {
-            text-align: center;
-            padding: 2rem 0;
-            color: var(--text-muted);
-            font-size: 0.9rem;
-            border-top: 1px solid var(--card-bg);
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ernest Sheldon | IT Help Desk &amp; Network Support Portfolio</title>
+  <meta name="description" content="Ernest Sheldon — IT Help Desk &amp; Network Support portfolio featuring hands-on Active Directory, VMware, Wireshark, Cisco Packet Tracer, and Linux CLI labs.">
+  <meta property="og:title" content="Ernest Sheldon | IT Help Desk &amp; Network Support Portfolio">
+  <meta property="og:description" content="Hands-on home lab case studies, interactive OSI troubleshooting workbench, and IT support resume.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/styles.css">
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-    <div class="container">
-        <header>
-            <h1>IT Help Desk & Network Support</h1>
-            <div class="subtitle">Hands-On Home Lab Experience & System Administration</div>
-            <p class="summary">
-                Detail-oriented IT Support Candidate with practical home lab experience in Active Directory, VMware virtualization, Linux terminal administration, and Wireshark packet analysis. Dedicated to structured, OSI-based troubleshooting and technical customer support.
-            </p>
-            <a href="mailto:your-email@example.com" class="contact-btn">Contact Me</a>
-        </header>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html">
+        <span class="brand-mark" aria-hidden="true">&gt;_</span>
+        <span data-cfg-text="brandHandle">ES // IT-OPS</span>
+      </a>
 
-        <section id="skills">
-            <h2>Core Competencies</h2>
-            <div class="grid">
-                <div class="card">
-                    <h3>Identity & Access Management</h3>
-                    <p>Configured and managed user directory environments inside virtual labs.</p>
-                    <span class="tag">Active Directory</span>
-                    <span class="tag">User Creation</span>
-                    <span class="tag">Password Resets</span>
-                    <span class="tag">OU Structuring</span>
-                    <span class="tag">Basic GPOs</span>
-                </div>
+      <div class="nav-wrap" data-nav-wrap>
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a class="nav-link is-active" href="./index.html" aria-current="page">Home</a>
+          <a class="nav-link" href="./labs.html">Labs</a>
+          <a class="nav-link" href="./runbooks.html">Runbooks</a>
+          <a class="nav-link" href="./resume.html">Resume</a>
+        </nav>
+      </div>
 
-                <div class="card">
-                    <h3>Networking & Diagnostics</h3>
-                    <p>Applied structured OSI model troubleshooting to diagnose connection issues.</p>
-                    <span class="tag">Wireshark</span>
-                    <span class="tag">Cisco Packet Tracer</span>
-                    <span class="tag">OSI Model</span>
-                    <span class="tag">TCP/IP</span>
-                    <span class="tag">Subnetting</span>
-                </div>
-
-                <div class="card">
-                    <h3>Systems & Command Line</h3>
-                    <p>Comfortable managing guest systems and navigating Linux environments via CLI.</p>
-                    <span class="tag">VMware</span>
-                    <span class="tag">Linux Terminal/Bash</span>
-                    <span class="tag">Log Review</span>
-                    <span class="tag">Windows OS</span>
-                    <span class="tag">System Diagnostics</span>
-                </div>
-            </div>
-        </section>
-
-        <section id="labs">
-            <h2>Practical Lab Projects</h2>
-            <div class="card" style="margin-bottom: 1.5rem;">
-                <h3>Active Directory Enterprise Setup (VMware)</h3>
-                <ul>
-                    <li>Deployed a virtual domain controller environment using VMware.</li>
-                    <li>Created organizational units (OUs), populated user accounts, and configured security groups.</li>
-                    <li>Practiced common tier-1 help desk tickets, including account lockouts, password resets, and permission adjustments.</li>
-                </ul>
-            </div>
-
-            <div class="card">
-                <h3>Network Analysis & Linux Troubleshooting</h3>
-                <ul>
-                    <li>Utilized Cisco Packet Tracer to design and test basic network topologies and routing configurations.</li>
-                    <li>Captured and analyzed live network traffic with Wireshark to verify protocol behavior across TCP/IP layers.</li>
-                    <li>Used Linux terminal commands (`netstat`, `ping`, `traceroute`, `journalctl`, `chmod`) to troubleshoot system and connectivity errors.</li>
-                </ul>
-            </div>
-        </section>
-
-        <section id="approach">
-            <h2>Troubleshooting Methodology</h2>
-            <div class="card">
-                <h3>Layered Problem-Solving</h3>
-                <p>When approaching support requests, I systematically isolate problems using a bottom-up OSI approach:</p>
-                <ul>
-                    <li><strong>Physical & Layer 2/3:</strong> Verify physical links, cable integrity, IP assignment, and default gateway connectivity.</li>
-                    <li><strong>System & Access:</strong> Check local service status, review system logs, and verify user account permissions.</li>
-                    <li><strong>Application & User:</strong> Confirm application configs, communicate updates clearly to the end-user, and document resolution steps for team knowledge bases.</li>
-                </ul>
-            </div>
-        </section>
-
-        <footer>
-            <p>&copy; 2026 | Built for IT Help Desk & Technical Support Roles</p>
-        </footer>
+      <div class="header-actions">
+        <span class="status-pill" title="Availability status">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span>Open to IT Roles</span>
+        </span>
+        <button type="button" class="icon-btn" data-theme-toggle aria-label="Switch theme">☀ Light</button>
+        <button type="button" class="icon-btn mobile-menu-btn" data-menu-toggle aria-expanded="false" aria-label="Toggle navigation menu">☰ Menu</button>
+      </div>
     </div>
+  </header>
 
+  <main id="main-content">
+    <!-- Hero Command Center -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <div class="hero-meta-badge">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span data-cfg-text="availability">Available for Tier 1 / Tier 2 IT Support Roles</span>
+            </div>
+            <div class="hero-name" data-cfg-text="name">Ernest Sheldon</div>
+            <h1 class="hero-title" data-cfg-text="headline">IT Help Desk &amp; Network Support Specialist</h1>
+            <p class="hero-summary">
+              Detail-oriented IT Support candidate with hands-on home lab experience in Active Directory administration, VMware virtualization, Wireshark packet analysis, Cisco Packet Tracer topologies, and Linux CLI diagnostics. Committed to calm customer support and structured, bottom-up OSI troubleshooting.
+            </p>
+            <div class="btn-row">
+              <a class="btn btn-primary" href="./labs.html">Explore Lab Case Studies</a>
+              <a class="btn btn-secondary" href="./runbooks.html">Interactive Runbooks</a>
+              <a class="btn btn-ghost" href="./resume.html">View Resume</a>
+            </div>
+            <div class="hero-location">
+              <span data-cfg-text="location">United States · Open to Remote &amp; On-Site</span>
+              <span>GitHub: <a data-cfg-github href="https://github.com/ernestsheldon" target="_blank" rel="noopener noreferrer">@ernestsheldon</a></span>
+            </div>
+          </div>
+
+          <!-- Interactive NOC Terminal -->
+          <div class="terminal-window" aria-label="Interactive IT support terminal">
+            <div class="terminal-chrome">
+              <div class="terminal-dots" aria-hidden="true">
+                <span class="dot-red"></span>
+                <span class="dot-amber"></span>
+                <span class="dot-green"></span>
+              </div>
+              <span class="terminal-title">ernest@noc-lab — bash</span>
+              <span class="terminal-title">READY</span>
+            </div>
+            <div class="terminal-body" id="terminal-output" aria-live="polite">
+              <div class="term-line"><span class="term-prompt">ernest@noc-lab:~$</span> <span class="term-cmd">whoami</span></div>
+              <div class="term-line"><span class="term-ok">Ernest Sheldon</span> · IT Help Desk &amp; Network Support</div>
+              <div class="term-line"><span class="term-muted">Lab Stack: VMware · Active Directory · Wireshark · Packet Tracer · Linux</span></div>
+              <div class="term-line"><span class="term-prompt">ernest@noc-lab:~$</span> <span class="term-cmd">status --check</span></div>
+              <div class="term-line"><span class="term-ok">[OK]</span> Bottom-up OSI diagnostics &amp; Tier-1 ticket runbooks loaded.</div>
+              <div class="term-line"><span class="term-muted">Click a command chip below or type 'help' and press Enter.</span></div>
+            </div>
+            <div class="terminal-chips" aria-label="Quick terminal commands">
+              <button type="button" class="term-chip" data-term-cmd="skills">skills</button>
+              <button type="button" class="term-chip" data-term-cmd="labs">labs</button>
+              <button type="button" class="term-chip" data-term-cmd="osi">osi</button>
+              <button type="button" class="term-chip" data-term-cmd="ping">ping</button>
+              <button type="button" class="term-chip" data-term-cmd="github">github</button>
+              <button type="button" class="term-chip" data-term-cmd="clear">clear</button>
+            </div>
+            <form class="terminal-input-row" id="terminal-form">
+              <label for="terminal-input">$</label>
+              <input id="terminal-input" class="terminal-input" type="text" placeholder="Type help, skills, labs, osi, ping..." autocomplete="off" spellcheck="false">
+            </form>
+          </div>
+        </div>
+
+        <!-- Capabilities Strip -->
+        <div class="stats-strip reveal">
+          <div class="stat-tile">
+            <div class="stat-label">IAM &amp; Directory</div>
+            <div class="stat-value">Active Directory</div>
+            <p class="stat-note">OUs, users, security groups, resets, lockouts &amp; basic GPOs</p>
+          </div>
+          <div class="stat-tile">
+            <div class="stat-label">Packet &amp; Routing</div>
+            <div class="stat-value">Wireshark + Tracer</div>
+            <p class="stat-note">TCP/IP captures, DNS/DHCP inspection &amp; subnet labs</p>
+          </div>
+          <div class="stat-tile">
+            <div class="stat-label">Systems &amp; CLI</div>
+            <div class="stat-value">VMware + Linux</div>
+            <p class="stat-note">Virtual guest admin, Bash diagnostics &amp; log review</p>
+          </div>
+          <div class="stat-tile">
+            <div class="stat-label">Methodology</div>
+            <div class="stat-value">7-Layer OSI</div>
+            <p class="stat-note">Structured isolation, clear user updates &amp; KB docs</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Competencies (2x2 Balanced Grid — fixes tablet orphan-card layout) -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-eyebrow">// 01. Core Competencies</div>
+            <h2 class="section-title">Technical Support Stack</h2>
+            <p class="section-lead">Practical skills built and verified inside virtualized home lab environments and everyday software troubleshooting.</p>
+          </div>
+        </div>
+
+        <div class="grid-2 reveal">
+          <article class="card">
+            <div class="card-kicker">Directory &amp; Access</div>
+            <h3>Identity &amp; Access Management</h3>
+            <p>Configured and administered multi-user directory structures inside virtual domain environments, handling day-to-day Tier-1 identity tickets.</p>
+            <div class="tag-list">
+              <span class="tag">Active Directory</span>
+              <span class="tag">User Provisioning</span>
+              <span class="tag">Password Resets</span>
+              <span class="tag">OU Structuring</span>
+              <span class="tag">Security Groups</span>
+              <span class="tag">Basic GPOs</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-kicker">Network Operations</div>
+            <h3>Networking &amp; Packet Analysis</h3>
+            <p>Applied bottom-up OSI troubleshooting and packet inspection to validate TCP/IP routing, name resolution, and connectivity paths.</p>
+            <div class="tag-list">
+              <span class="tag">Wireshark</span>
+              <span class="tag">Cisco Packet Tracer</span>
+              <span class="tag">OSI Model</span>
+              <span class="tag">TCP/IP</span>
+              <span class="tag">DNS / DHCP</span>
+              <span class="tag">Subnetting</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-kicker">OS &amp; Virtualization</div>
+            <h3>Systems &amp; Command Line</h3>
+            <p>Comfortable provisioning virtual guest machines, diagnosing Windows endpoints, and navigating Linux systems cleanly through Bash.</p>
+            <div class="tag-list">
+              <span class="tag">VMware</span>
+              <span class="tag">Linux Terminal / Bash</span>
+              <span class="tag">Windows 10/11 &amp; Server</span>
+              <span class="tag">journalctl &amp; Event Logs</span>
+              <span class="tag">Permissions (chmod)</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-kicker">Service Delivery</div>
+            <h3>Help Desk Operations &amp; Tooling</h3>
+            <p>Focused on calm communication, reproducible root-cause analysis, concise KB documentation, and building small utilities to simplify workflows.</p>
+            <div class="tag-list">
+              <span class="tag tag-emerald">Ticket Triage</span>
+              <span class="tag tag-emerald">End-User Communication</span>
+              <span class="tag tag-emerald">KB Documentation</span>
+              <span class="tag">Git / GitHub</span>
+              <span class="tag">HTML / Dart Tooling</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Lab Case Studies -->
+    <section id="labs" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-eyebrow">// 02. Hands-On Home Labs</div>
+            <h2 class="section-title">Practical Lab Case Studies</h2>
+            <p class="section-lead">Each lab includes architecture diagrams, exact CLI commands, and simulated help desk tickets.</p>
+          </div>
+          <a class="btn btn-secondary btn-sm" href="./labs.html">View All Labs &amp; Diagrams →</a>
+        </div>
+
+        <div class="grid-3 reveal">
+          <article class="card">
+            <div class="card-kicker">Lab 01 · VMware + AD</div>
+            <h3>Active Directory Enterprise Setup</h3>
+            <p>Deployed a virtual Windows Server Domain Controller in VMware alongside client workstations to practice real identity workflows.</p>
+            <ul>
+              <li>Structured department OUs, user accounts, and role-based security groups.</li>
+              <li>Tested Group Policy enforcement with <code>gpupdate /force</code> and <code>gpresult /r</code>.</li>
+              <li>Resolved simulated lockouts, password resets, and share permissions.</li>
+            </ul>
+            <div class="btn-row" style="margin-top:1.1rem;">
+              <a class="btn btn-ghost btn-sm" href="./labs.html#lab-ad">Open Case Study →</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-kicker">Lab 02 · Packet Tracer + Wireshark</div>
+            <h3>Network Topology &amp; Packet Analysis</h3>
+            <p>Built routed multi-subnet topologies in Cisco Packet Tracer and inspected live packets with Wireshark display filters.</p>
+            <ul>
+              <li>Tested gateway routing, ARP discovery, and ICMP reachability across subnets.</li>
+              <li>Filtered captures with <code>dns</code>, <code>icmp</code>, and <code>tcp.flags.syn == 1</code>.</li>
+              <li>Isolated L2/L3 drops vs L4 firewall timeouts systematically.</li>
+            </ul>
+            <div class="btn-row" style="margin-top:1.1rem;">
+              <a class="btn btn-ghost btn-sm" href="./labs.html#lab-network">Open Case Study →</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-kicker">Lab 03 · Linux Bash Diagnostics</div>
+            <h3>Linux Service &amp; CLI Troubleshooting</h3>
+            <p>Diagnosed simulated daemon failures, port binding mismatches, and file permission errors in Linux guest VMs.</p>
+            <ul>
+              <li>Audited active sockets and reachability via <code>netstat</code>, <code>ping</code>, and <code>traceroute</code>.</li>
+              <li>Reviewed service logs with <code>journalctl</code> to pinpoint startup faults.</li>
+              <li>Corrected script and directory access safely using <code>chmod</code>.</li>
+            </ul>
+            <div class="btn-row" style="margin-top:1.1rem;">
+              <a class="btn btn-ghost btn-sm" href="./labs.html#lab-linux">Open Case Study →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive OSI Quick Troubleshooter -->
+    <section id="approach" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-eyebrow">// 03. Troubleshooting Methodology</div>
+            <h2 class="section-title">Interactive Bottom-Up OSI Explorer</h2>
+            <p class="section-lead">Click any OSI layer to inspect common failure symptoms, copyable Windows/Linux commands, and Wireshark filters.</p>
+          </div>
+          <a class="btn btn-secondary btn-sm" href="./runbooks.html#simulator">Launch Ticket Simulator →</a>
+        </div>
+
+        <div class="osi-layout reveal" data-osi-explorer>
+          <div class="osi-stack" data-osi-stack aria-label="OSI 7 layers"></div>
+          <div class="osi-panel" data-osi-detail aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GitHub Projects & Certifications -->
+    <section class="section">
+      <div class="container">
+        <div class="grid-2 reveal">
+          <article class="card">
+            <div class="card-kicker">// 04. Builder Mindset</div>
+            <h3>GitHub Utilities &amp; Application Projects</h3>
+            <p>Beyond system administration, I enjoy building small tools and exploring cross-platform development on GitHub — helpful when writing scripts, automating lookups, or supporting web apps.</p>
+            <ul>
+              <li><strong><a href="https://github.com/ernestsheldon/workplacespringapp" target="_blank" rel="noopener noreferrer">workplacespringapp</a></strong> — Practical HTML workplace formula utility calculating spring run measurements.</li>
+              <li><strong>Flutter &amp; Dart Exploration</strong> — Public repositories including <code>flutter-clock-public-demo</code> and <code>webpointtrackerx</code>.</li>
+            </ul>
+            <div class="btn-row" style="margin-top:1.1rem;">
+              <a class="btn btn-secondary btn-sm" data-cfg-github href="https://github.com/ernestsheldon" target="_blank" rel="noopener noreferrer">Browse GitHub (@ernestsheldon)</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-kicker">// 05. Learning &amp; Credentials</div>
+            <h3>Certification Track &amp; Lab Focus</h3>
+            <p>Continuously sharpening foundational IT support and networking skills through structured study and hands-on lab verification:</p>
+            <ul data-cfg-certs></ul>
+            <div class="btn-row" style="margin-top:1.1rem;">
+              <a class="btn btn-ghost btn-sm" href="./resume.html">Open Print-Ready Resume →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact CTA -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="cta-panel reveal">
+          <div style="max-width:620px;">
+            <div class="section-eyebrow">// Let's Connect</div>
+            <h2 style="margin-bottom:0.45rem;">Ready for Tier 1 / Tier 2 IT Help Desk &amp; Support Teams</h2>
+            <p style="margin-bottom:0;color:var(--text-secondary);">
+              Explore my hands-on lab documentation, test the interactive ticket simulator, or review my print-ready resume.
+            </p>
+          </div>
+          <div class="btn-row" data-dynamic-contact data-show-note-when-empty="true">
+            <a class="btn btn-primary" data-cfg-github href="https://github.com/ernestsheldon" target="_blank" rel="noopener noreferrer">GitHub Profile</a>
+            <a class="btn btn-secondary" href="./resume.html">Resume / Print PDF</a>
+            <button type="button" class="btn btn-ghost" data-copy-summary>Copy Portfolio Info</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p style="margin:0;">&copy; <span data-cfg-year>2026</span> <span data-cfg-text="name">Ernest Sheldon</span> · Built for IT Help Desk &amp; Network Support Roles</p>
+      <div class="footer-links">
+        <a href="./index.html">Home</a>
+        <a href="./labs.html">Labs</a>
+        <a href="./runbooks.html">Runbooks</a>
+        <a href="./resume.html">Resume</a>
+        <a data-cfg-github href="https://github.com/ernestsheldon" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./js/config.js"></script>
+  <script src="./js/main.js"></script>
 </body>
 </html>

@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home Lab Case Studies | Ernest Sheldon IT Portfolio</title>
+  <meta name="description" content="Hands-on IT home lab case studies by Ernest Sheldon: Active Directory in VMware, Wireshark &amp; Cisco Packet Tracer networking, and Linux CLI troubleshooting.">
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html">
+        <span class="brand-mark" aria-hidden="true">&gt;_</span>
+        <span data-cfg-text="brandHandle">ES // IT-OPS</span>
+      </a>
+
+      <div class="nav-wrap" data-nav-wrap>
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a class="nav-link" href="./index.html">Home</a>
+          <a class="nav-link is-active" href="./labs.html" aria-current="page">Labs</a>
+          <a class="nav-link" href="./runbooks.html">Runbooks</a>
+          <a class="nav-link" href="./resume.html">Resume</a>
+        </nav>
+      </div>
+
+      <div class="header-actions">
+        <span class="status-pill"><span class="status-dot" aria-hidden="true"></span><span>Open to IT Roles</span></span>
+        <button type="button" class="icon-btn" data-theme-toggle aria-label="Switch theme">☀ Light</button>
+        <button type="button" class="icon-btn mobile-menu-btn" data-menu-toggle aria-expanded="false" aria-label="Toggle navigation menu">☰ Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <div class="section-eyebrow">// Home Lab Documentation</div>
+        <h1>Interactive Lab Case Studies</h1>
+        <p class="section-lead">
+          Filter by domain or switch tabs inside each lab to review the virtual topology diagram, step-by-step setup, copyable CLI commands, and real help desk scenarios practiced.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar" role="group" aria-label="Filter labs by category">
+          <button type="button" class="filter-pill is-active" data-lab-filter="all" aria-pressed="true">All Labs (3)</button>
+          <button type="button" class="filter-pill" data-lab-filter="ad" aria-pressed="false">Active Directory</button>
+          <button type="button" class="filter-pill" data-lab-filter="network" aria-pressed="false">Networking &amp; Wireshark</button>
+          <button type="button" class="filter-pill" data-lab-filter="linux" aria-pressed="false">Linux &amp; CLI</button>
+        </div>
+
+        <!-- Lab 1: Active Directory -->
+        <article id="lab-ad" class="lab-card" data-lab-category="ad" data-tab-group>
+          <div class="card-head">
+            <div>
+              <div class="card-kicker">Lab 01 · Identity &amp; Access Management</div>
+              <h2 style="margin-bottom:0.35rem;">Active Directory Enterprise Setup (VMware)</h2>
+              <p style="margin-bottom:0;color:var(--text-secondary);">Virtualized Windows Domain Controller with structured OUs, security groups, GPO baselines, and Tier-1 help desk ticket drills.</p>
+            </div>
+            <span class="tag tag-emerald">VMware + AD DS</span>
+          </div>
+
+          <div class="tab-bar" role="tablist" aria-label="Active Directory lab details">
+            <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-tab-target="arch">Architecture Diagram</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab-target="steps">Walkthrough</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab-target="cli">CLI Commands</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab-target="tickets">Tickets Practiced</button>
+          </div>
+
+          <div class="tab-panel is-active" data-tab-panel="arch">
+            <div class="diagram-frame">
+              <svg viewBox="0 0 760 230" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="VMware Active Directory lab architecture diagram">
+                <rect x="12" y="12" width="736" height="206" rx="12" fill="#07101f" stroke="#1e3a5f" stroke-width="1.5"/>
+                <text x="28" y="36" fill="#38bdf8" font-family="JetBrains Mono, monospace" font-size="12">VMware Host Network · NAT / Host-Only Subnet (192.168.10.0/24)</text>
+
+                <!-- DC01 -->
+                <rect x="34" y="60" width="210" height="128" rx="10" fill="#0d1b31" stroke="#38bdf8" stroke-width="1.5"/>
+                <text x="50" y="86" fill="#f1f5f9" font-family="Space Grotesk, sans-serif" font-size="15" font-weight="700">DC01.lab.local</text>
+                <text x="50" y="106" fill="#10b981" font-family="JetBrains Mono, monospace" font-size="11">192.168.10.10 · AD DS / DNS</text>
+                <text x="50" y="130" fill="#94a3b8" font-family="Inter, sans-serif" font-size="12">• Forest &amp; Domain Controller</text>
+                <text x="50" y="150" fill="#94a3b8" font-family="Inter, sans-serif" font-size="12">• OUs: IT, Finance, HR</text>
+                <text x="50" y="170" fill="#94a3b8" font-family="Inter, sans-serif" font-size="12">• Password &amp; Lockout GPOs</text>
+
+                <!-- Switch / Link -->
+                <line x1="244" y1="124" x2="316" y2="124" stroke="#38bdf8" stroke-width="2" stroke-dasharray="5 4"/>
+                <rect x="316" y="88" width="128" height="72" rx="10" fill="#0b1729" stroke="#10b981" stroke-width="1.5"/>
+                <text x="340" y="118" fill="#10b981" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">vSwitch0</text>
+                <text x="330" y="140" fill="#94a3b8" font-family="JetBrains Mono, monospace" font-size="11">LDAP / Kerberos</text>
+                <line x1="444" y1="124" x2="516" y2="124" stroke="#38bdf8" stroke-width="2" stroke-dasharray="5 4"/>
+
+                <!-- Clients -->
+                <rect x="516" y="54" width="210" height="62" rx="10" fill="#0d1b31" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1.5"/>
+                <text x="532" y="80" fill="#f1f5f9" font-family="Space Grotesk, sans-serif" font-size="14" font-weight="700">WS-FINANCE-01</text>
+                <text x="532" y="100" fill="#7dd3fc" font-family="JetBrains Mono, monospace" font-size="11">192.168.10.41 · Domain Joined</text>
+
+                <rect x="516" y="130" width="210" height="62" rx="10" fill="#0d1b31" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1.5"/>
+                <text x="532" y="156" fill="#f1f5f9" font-family="Space Grotesk, sans-serif" font-size="14" font-weight="700">WS-HELPDESK-02</text>
+                <text x="532" y="176" fill="#7dd3fc" font-family="JetBrains Mono, monospace" font-size="11">192.168.10.42 · RSAT Admin</text>
+              </svg>
+            </div>
+          </div>
+
+          <div class="tab-panel" data-tab-panel="steps">
+            <ul>
+              <li>Provisioned virtual network adapters in VMware so Domain Controller (<code>192.168.10.10</code>) served internal DNS cleanly to guest clients.</li>
+              <li>Promoted server to Domain Controller and organized directory into department Organizational Units (<code>IT</code>, <code>Finance</code>, <code>HR</code>).</li>
+              <li>Created standard user accounts, role-based security groups, and NTFS/shared folder permissions using least-privilege principles.</li>
+              <li>Linked basic Group Policy Objects (password complexity, account lockout threshold, desktop/drive baseline) and verified inheritance.</li>
+            </ul>
+          </div>
+
+          <div class="tab-panel" data-tab-panel="cli">
+            <div class="card-kicker">Check User Account &amp; Lockout Status</div>
+            <div class="cmd-box"><code>net user jdoe /domain</code><button type="button" class="copy-btn" data-copy="net user jdoe /domain">Copy</button></div>
+            <div class="card-kicker">Force &amp; Verify Group Policy Application</div>
+            <div class="cmd-box"><code>gpupdate /force &amp;&amp; gpresult /r</code><button type="button" class="copy-btn" data-copy="gpupdate /force && gpresult /r">Copy</button></div>
+            <div class="card-kicker">Verify Domain Controller DNS Resolution</div>
+            <div class="cmd-box"><code>nslookup lab.local 192.168.10.10</code><button type="button" class="copy-btn" data-copy="nslookup lab.local 192.168.10.10">Copy</button></div>
+          </div>
+
+          <div class="tab-panel" data-tab-panel="tickets">
+            <ul>
+              <li><strong>Account Lockout Loop:</strong> Located stale cached credentials on client workstation causing repeated lockouts after a password reset.</li>
+              <li><strong>Access Request:</strong> Added user to department security group, refreshed Kerberos/group membership, and verified shared drive access.</li>
+              <li><strong>Domain Join DNS Failure:</strong> Corrected client DNS pointer from external ISP DNS to internal DC IP so domain join succeeded.</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Lab 2: Networking & Wireshark -->
+        <article id="lab-network" class="lab-card" data-lab-category="network" data-tab-group>
+          <div class="card-head">
+            <div>
+              <div class="card-kicker">Lab 02 · Networking &amp; Packet Inspection</div>
+              <h2 style="margin-bottom:0.35rem;">Network Topology &amp; Wireshark Analysis</h2>
+              <p style="margin-bottom:0;color:var(--text-secondary);">Designed multi-subnet routed networks in Cisco Packet Tracer and captured live TCP/IP traffic in Wireshark.</p>
+            </div>
+            <span class="tag">Packet Tracer + Wireshark</span>
+          </div>
+
+          <div class="tab-bar" role="tablist" aria-label="Networking lab details">
+            <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-tab-target="arch">Topology Diagram</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab-target="steps">Walkthrough</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab-target="cli">Wireshark Filters</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab-target="tickets">Tickets Practiced</button>
+          </div>
+
+          <div class="tab-panel is-active" data-tab-panel="arch">
+            <div class="diagram-frame">
+              <svg viewBox="0 0 760 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Multi-subnet Cisco Packet Tracer and Wireshark topology diagram">
+                <rect x="12" y="12" width="736" height="196" rx="12" fill="#07101f" stroke="#1e3a5f" stroke-width="1.5"/>
+                <text x="28" y="36" fill="#38bdf8" font-family="JetBrains Mono, monospace" font-size="12">Multi-Subnet Routing &amp; Packet Capture Lab</text>
+
+                <!-- Subnet A -->
+                <rect x="30" y="64" width="180" height="114" rx="10" fill="#0d1b31" stroke="#38bdf8" stroke-width="1.5"/>
+                <text x="46" y="90" fill="#f1f5f9" font-family="Space Grotesk, sans-serif" font-size="14" font-weight="700">LAN Subnet A</text>
+                <text x="46" y="110" fill="#7dd3fc" font-family="JetBrains Mono, monospace" font-size="11">192.168.10.0/24</text>
+                <text x="46" y="136" fill="#94a3b8" font-family="Inter, sans-serif" font-size="12">PC-A + Wireshark Tap</text>
+                <text x="46" y="156" fill="#94a3b8" font-family="Inter, sans-serif" font-size="12">GW: 192.168.10.1</text>
+
+                <line x1="210" y1="121" x2="295" y2="121" stroke="#10b981" stroke-width="2.5"/>
+
+                <!-- Router -->
+                <rect x="295" y="72" width="170" height="98" rx="10" fill="#0b1729" stroke="#10b981" stroke-width="1.8"/>
+                <text x="330" y="102" fill="#10b981" font-family="Space Grotesk, sans-serif" font-size="15" font-weight="700">Core Router</text>
+                <text x="312" y="125" fill="#cbd5e1" font-family="JetBrains Mono, monospace" font-size="11">Gi0/0: 192.168.10.1</text>
+                <text x="312" y="145" fill="#cbd5e1" font-family="JetBrains Mono, monospace" font-size="11">Gi0/1: 192.168.20.1</text>
+
+                <line x1="465" y1="121" x2="550" y2="121" stroke="#10b981" stroke-width="2.5"/>
+
+                <!-- Subnet B -->
+                <rect x="550" y="64" width="180" height="114" rx="10" fill="#0d1b31" stroke="#38bdf8" stroke-width="1.5"/>
+                <text x="566" y="90" fill="#f1f5f9" font-family="Space Grotesk, sans-serif" font-size="14" font-weight="700">Server Subnet B</text>
+                <text x="566" y="110" fill="#7dd3fc" font-family="JetBrains Mono, monospace" font-size="11">192.168.20.0/24</text>
+                <text x="566" y="136" fill="#94a3b8" font-family="Inter, sans-serif" font-size="12">DNS / Web Test Host</text>
+                <text x="566" y="156" fill="#94a3b8" font-family="Inter, sans-serif" font-size="12">GW: 192.168.20.1</text>
+              </svg>
+            </div>
+          </div>
+
+          <div class="tab-panel" data-tab-panel="steps">
+            <ul>
+              <li>Built switched and routed topologies in Cisco Packet Tracer with distinct IPv4 subnets and default gateways.</li>
+              <li>Verified Layer 2 ARP resolution and Layer 3 routing tables using simulation mode and ICMP echo checks.</li>
+              <li>Captured live traffic in Wireshark to observe full TCP 3-way handshakes, DNS query/response pairs, and DHCP leases.</li>
+            </ul>
+          </div>
+
+          <div class="tab-panel" data-tab-panel="cli">
+            <div class="card-kicker">Inspect TCP Handshakes &amp; Drops</div>
+            <div class="cmd-box"><code>tcp.flags.syn == 1 || tcp.flags.reset == 1</code><button type="button" class="copy-btn" data-copy="tcp.flags.syn == 1 || tcp.flags.reset == 1">Copy</button></div>
+            <div class="card-kicker">Isolate DNS &amp; DHCP Traffic</div>
+            <div class="cmd-box"><code>dns || dhcp</code><button type="button" class="copy-btn" data-copy="dns || dhcp">Copy</button></div>
+            <div class="card-kicker">Check ARP &amp; ICMP Path Health</div>
+            <div class="cmd-box"><code>arp || icmp</code><button type="button" class="copy-btn" data-copy="arp || icmp">Copy</button></div>
+          </div>
+
+          <div class="tab-panel" data-tab-panel="tickets">
+            <ul>
+              <li><strong>APIPA 169.254.x.x Diagnosis:</strong> Confirmed DHCP Discover broadcasts without Offer responses and traced back to VLAN mismatch.</li>
+              <li><strong>Wrong Gateway / Subnet Mask:</strong> Caught overlapping /24 vs /25 mask configuration preventing cross-subnet traffic.</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Lab 3: Linux CLI -->
+        <article id="lab-linux" class="lab-card" data-lab-category="linux" data-tab-group>
+          <div class="card-head">
+            <div>
+              <div class="card-kicker">Lab 03 · Linux Systems &amp; Diagnostics</div>
+              <h2 style="margin-bottom:0.35rem;">Linux CLI &amp; Service Troubleshooting</h2>
+              <p style="margin-bottom:0;color:var(--text-secondary);">Hands-on system log analysis, socket auditing, connectivity tracing, and file permission repair in Linux VMs.</p>
+            </div>
+            <span class="tag tag-amber">Linux / Bash</span>
+          </div>
+
+          <div class="tab-bar" role="tablist" aria-label="Linux lab details">
+            <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-tab-target="arch">Workflow Diagram</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab-target="steps">Walkthrough</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab-target="cli">Linux Commands</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab-target="tickets">Tickets Practiced</button>
+          </div>
+
+          <div class="tab-panel is-active" data-tab-panel="arch">
+            <div class="diagram-frame">
+              <svg viewBox="0 0 760 190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Linux CLI troubleshooting diagnostic pipeline diagram">
+                <rect x="12" y="12" width="736" height="166" rx="12" fill="#07101f" stroke="#1e3a5f" stroke-width="1.5"/>
+                <text x="28" y="36" fill="#38bdf8" font-family="JetBrains Mono, monospace" font-size="12">Linux Diagnostic Pipeline (Network → Sockets → Logs → Permissions)</text>
+
+                <rect x="28" y="60" width="155" height="90" rx="10" fill="#0d1b31" stroke="#38bdf8" stroke-width="1.5"/>
+                <text x="44" y="88" fill="#38bdf8" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">1. Reachability</text>
+                <text x="44" y="112" fill="#cbd5e1" font-family="JetBrains Mono, monospace" font-size="11">ping &amp; traceroute</text>
+                <text x="44" y="132" fill="#94a3b8" font-family="Inter, sans-serif" font-size="11">Verify gateway &amp; hops</text>
+
+                <line x1="183" y1="105" x2="210" y2="105" stroke="#10b981" stroke-width="2"/>
+
+                <rect x="210" y="60" width="155" height="90" rx="10" fill="#0d1b31" stroke="#38bdf8" stroke-width="1.5"/>
+                <text x="226" y="88" fill="#38bdf8" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">2. Open Ports</text>
+                <text x="226" y="112" fill="#cbd5e1" font-family="JetBrains Mono, monospace" font-size="11">netstat / ss -tulnp</text>
+                <text x="226" y="132" fill="#94a3b8" font-family="Inter, sans-serif" font-size="11">Check bind IP &amp; PID</text>
+
+                <line x1="365" y1="105" x2="392" y2="105" stroke="#10b981" stroke-width="2"/>
+
+                <rect x="392" y="60" width="155" height="90" rx="10" fill="#0d1b31" stroke="#38bdf8" stroke-width="1.5"/>
+                <text x="408" y="88" fill="#38bdf8" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">3. System Logs</text>
+                <text x="408" y="112" fill="#cbd5e1" font-family="JetBrains Mono, monospace" font-size="11">journalctl -xe</text>
+                <text x="408" y="132" fill="#94a3b8" font-family="Inter, sans-serif" font-size="11">Read daemon errors</text>
+
+                <line x1="547" y1="105" x2="574" y2="105" stroke="#10b981" stroke-width="2"/>
+
+                <rect x="574" y="60" width="155" height="90" rx="10" fill="#0d1b31" stroke="#10b981" stroke-width="1.5"/>
+                <text x="590" y="88" fill="#10b981" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">4. Access Fix</text>
+                <text x="590" y="112" fill="#cbd5e1" font-family="JetBrains Mono, monospace" font-size="11">chmod / systemctl</text>
+                <text x="590" y="132" fill="#94a3b8" font-family="Inter, sans-serif" font-size="11">Restore &amp; document</text>
+              </svg>
+            </div>
+          </div>
+
+          <div class="tab-panel" data-tab-panel="steps">
+            <ul>
+              <li>Verified local gateway and upstream path health with <code>ping</code> and <code>traceroute</code> before inspecting application services.</li>
+              <li>Audited listening sockets using <code>netstat</code> and <code>ss</code> to catch services bound solely to loopback <code>127.0.0.1</code>.</li>
+              <li>Inspected systemd unit failures using <code>journalctl</code> and fixed non-executable script or restrictive directory permissions with <code>chmod</code>.</li>
+            </ul>
+          </div>
+
+          <div class="tab-panel" data-tab-panel="cli">
+            <div class="card-kicker">Check Listening Ports &amp; Active Connections</div>
+            <div class="cmd-box"><code>netstat -tulnp</code><button type="button" class="copy-btn" data-copy="netstat -tulnp">Copy</button></div>
+            <div class="card-kicker">Inspect Connectivity &amp; Hop Path</div>
+            <div class="cmd-box"><code>ping -c 4 192.168.10.1 &amp;&amp; traceroute 8.8.8.8</code><button type="button" class="copy-btn" data-copy="ping -c 4 192.168.10.1 && traceroute 8.8.8.8">Copy</button></div>
+            <div class="card-kicker">Review Recent Service Logs &amp; Fix Script Permissions</div>
+            <div class="cmd-box"><code>journalctl -xe --no-pager -n 40 &amp;&amp; chmod 750 /opt/scripts/backup.sh</code><button type="button" class="copy-btn" data-copy="journalctl -xe --no-pager -n 40 && chmod 750 /opt/scripts/backup.sh">Copy</button></div>
+          </div>
+
+          <div class="tab-panel" data-tab-panel="tickets">
+            <ul>
+              <li><strong>Permission Denied Cron/Backup Job:</strong> Identified missing execute bit and corrected file mode safely with <code>chmod</code> without over-granting <code>777</code>.</li>
+              <li><strong>Web Dashboard Unreachable Over LAN:</strong> Identified loopback-only bind + host firewall block and restored LAN access.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p style="margin:0;">&copy; <span data-cfg-year>2026</span> <span data-cfg-text="name">Ernest Sheldon</span> · Built for IT Help Desk &amp; Network Support Roles</p>
+      <div class="footer-links">
+        <a href="./index.html">Home</a>
+        <a href="./labs.html">Labs</a>
+        <a href="./runbooks.html">Runbooks</a>
+        <a href="./resume.html">Resume</a>
+        <a data-cfg-github href="https://github.com/ernestsheldon" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./js/config.js"></script>
+  <script src="./js/main.js"></script>
+</body>
+</html>
